@@ -1,0 +1,8 @@
+Connect to api.nasa.gov and pull US(?) data from the wildfire tracker
+Load returned JSON into objects stored in a relational database
+Connect Tableau to the database to explore past wildfire trends graphically
+Use ML to predict wildfires in the US for 2026
+
+7/31/2025 tasks:
+- Draw out database structure on paper
+- Experiment with pulling event data
